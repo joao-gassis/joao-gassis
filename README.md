@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://imgs.search.brave.com/dDuv-0gCQZkpDerKSySNv76vnRMi76kPCAxPGTw5nnU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzkwL2I5/LzVhLzkwYjk1YTYzMzBmY2RkOTVmMGVlOGJkYWExODhjYzZiLmpwZw" width="100%" alt="Banner de cibersegurança">
+<img src="./Pasted%20Image.png" width="100%" alt="Banner de apresentação">
 
 # Olá, eu sou João Pedro! 👋
 
@@ -45,13 +45,7 @@ Atualmente, compartilho minha evolução através de anotações técnicas, labo
 
 ## 🎯 Objetivo profissional
 
-Atuar na área de **Tecnologia da Informação**, com interesse em:
-
-- Suporte Técnico;
-- Infraestrutura;
-- Redes;
-- Administração de sistemas;
-- Segurança da Informação.
+Atuar na área de **Tecnologia da Informação**, com interesse em Suporte Técnico, Infraestrutura, Redes, Administração de Sistemas e Segurança da Informação.
 
 ## ⚡ Meu diferencial
 
@@ -66,20 +60,6 @@ Atuar na área de **Tecnologia da Informação**, com interesse em:
 - Análise de vulnerabilidades;
 - Fundamentos de segurança ofensiva;
 - Laboratórios práticos em máquinas virtuais.
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=joao-gassis&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joao-gassis&layout=compact&langs_count=8&theme=tokyonight"/>
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=joao-gassis&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-
-</div>
 
 ---
 
