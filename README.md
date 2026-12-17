@@ -16,11 +16,11 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Segurança Cibernética**, focado em construir uma base sólida em tecnologia, infraestrutura, redes e segurança ofensiva.
+Sou estudante de **Segurança Cibernética e Tecnologia da Informação**, construindo experiência prática em Linux, redes, suporte técnico, infraestrutura e segurança ofensiva.
 
-Gosto de entender como os sistemas funcionam por dentro — do hardware e sistemas operacionais até redes, vulnerabilidades e ambientes virtuais — para então descobrir como protegê-los.
+Tenho interesse em entender como os sistemas funcionam, identificar vulnerabilidades e aprender formas de protegê-los. Para isso, estudo por meio de laboratórios em máquinas virtuais, anotações técnicas e scripts de automação.
 
-Atualmente, compartilho minha evolução através de anotações técnicas, laboratórios em máquinas virtuais, estudos de redes e sistemas e scripts para automação.
+Atualmente, estou aprimorando meus conhecimentos em **TCP/IP, SQL, Python, Bash, Linux e análise de vulnerabilidades**, sempre buscando evoluir na área de tecnologia.
 
 ## 🛠️ Tecnologias e ferramentas
 
