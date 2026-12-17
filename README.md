@@ -29,7 +29,6 @@ Atualmente, compartilho minha evolução através de anotações técnicas, labo
 ![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Windows](https://img.shields.io/badge/Windows-111111?style=for-the-badge&logo=windows&logoColor=0078D6)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-111111?style=for-the-badge&logo=virtualbox&logoColor=183A61)
-![VMware](https://img.shields.io/badge/VMware-111111?style=for-the-badge&logo=vmware&logoColor=607078)
 
 ### Redes e scripting
 
