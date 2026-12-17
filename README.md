@@ -56,6 +56,8 @@ Atuar na área de **Tecnologia da Informação**, com interesse em Suporte Técn
 - Linux e linha de comando;
 - Administração de sistemas;
 - Redes e protocolos;
+- TCP/IP;
+- SQL;
 - Python e Bash;
 - Análise de vulnerabilidades;
 - Fundamentos de segurança ofensiva;
